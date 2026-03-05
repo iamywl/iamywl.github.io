@@ -14,13 +14,13 @@
 <body class="bg-slate-50 text-slate-800">
     <div id="app"></div>
 
-    <script src="data.js"></script>
+    <script src="js/data.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const app = document.getElementById('app');
             
             if (typeof resumeData === 'undefined') {
-                app.innerHTML = '<div class="text-center p-10 text-red-500">데이터를 불러올 수 없습니다. (data.js 확인 필요)</div>';
+                app.innerHTML = '<div class="text-center p-10 text-red-500">데이터를 불러올 수 없습니다. (js/data.js 확인 필요)</div>';
                 return;
             }
             
@@ -103,6 +103,13 @@
                             `).join('')}
                         </div>
                     </section>
+
+                    <!-- Footer -->
+                    <footer class="text-center mt-16 pt-8 border-t border-slate-200">
+                        <p class="text-xs text-slate-400 font-mono">
+                            Last Deployed: <span id="deploy-timestamp">2026-03-05T08:01:22Z</span>
+                        </p>
+                    </footer>
                 </div>
             `;
         });
